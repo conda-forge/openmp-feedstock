@@ -1,4 +1,4 @@
-{% set version = "23.1.6" %}
+{% set version = "23.1.7" %}
 # check https://clang.llvm.org/docs/OpenMPSupport.html
 # occasionally to see last fully supported openmp ver.
 {% set openmp_ver = "4.5" %}
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://github.com/llvm/llvm-project/archive/refs/tags/llvmorg-{{ version.replace(".rc", "-rc") }}.zip
-  sha256: 0abf895cb6e5f1c019ab7a59cc443086efa223bb5a69c75a7e90bd5233559b49
+  sha256: 02ef9d647179d775aed62e973a8b969e9cd8e5addb2fafd69209ae1f595bea8b
   patches:
     - patches/0001-don-t-build-z_Linux_asm.S-with-MSVC-ensure-__kmp_inv.patch
 
